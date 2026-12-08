@@ -5,11 +5,11 @@
 // 2.4 GHz network only (the ESP32 can't see 5 GHz). A phone hotspot works:
 // on an iPhone turn on "Maximize Compatibility".
 #define WIFI_SSID  "Wyers"
-#define WIFI_PASS  "absurddesk461"
+#define WIFI_PASS  "" //censored for repo
 
 // ntfy: any hard-to-guess name. Anyone who knows it can read your alerts,
 // so don't use "fortcluck". Subscribe to the same name in the ntfy app.
-#define NTFY_TOPIC "fortcluck-proj"
+#define NTFY_TOPIC "fortcluck-blank" //censored
 
 // Voice Monkey (Alexa). Leave both "" to send phone alerts only.
 //   VM_TOKEN : console -> API Tokens
